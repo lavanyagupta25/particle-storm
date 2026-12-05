@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Particle Storm</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<video id="video" playsinline muted autoplay></video>
+<canvas id="gl"></canvas>
+<canvas id="skel"></canvas>
+
+<div id="bar">
+  <div id="title">Particle Storm</div>
+  <div id="buttons">
+    <button class="btn on" id="btnCam">CAMERA</button>
+    <button class="btn on" id="btnAudio">AUDIO</button>
+    <button class="btn" id="btnReset">RESET</button>
+  </div>
+  <div id="spacer"></div>
+</div>
+
+<div id="legend">
+  <div class="h">Gestures</div>
+  <div><span class="i">✋</span><b>Move hand</b> — rotate sphere</div>
+  <div><span class="i">🤏</span><b>Pinch</b> — charge up &amp; shift colours</div>
+  <div><span class="i">💥</span><b>Release</b> — explode, then reform</div>
+  <div><span class="i">🙌</span><b>Two hands</b> pinch / spread — scale</div>
+</div>
+<div id="status">Starting…</div>
+
+<script src="main.js"></script>
+</body>
+</html>

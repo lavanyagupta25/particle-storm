@@ -1,0 +1,9 @@
+{
+  "name": "particle-storm",
+  "version": "1.0.0",
+  "description": "Hand-controlled 3D particle sphere (Three.js + MediaPipe Hands)",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server . -p 5173 -c-1 -o"
+  }
+}
